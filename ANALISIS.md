@@ -157,3 +157,20 @@ Skor builder 1–5 per kriteria brief juri z-ai/glm-5.3-flash, berurutan sesuai 
 | K5 — ide segar, bukan goodbye yang sudah dilihat seratus kali | 5 | Mekanisme aksi sosial tak-bisa-dibatalkan yang disengaja baterai plus beat saksi/eskalasi (Grandma mengesahkan foto itu) — bukan goodbye generik, bukan charger klise, bukan resignation. Berbeda dari F284 (like foto ex 2019) lewat audiens keluarga dan endorsement Grandma, sehingga segar sekaligus lebih kejam. |
 
 **Total: 24/25.** Profil kemenangan: K1/K4 aman penuh, K2+K5 menjadi penentu pairwise, K3 cukup kuat lewat brevity dan spesifik sosial meski tanpa detail hardware literal. Konsisten dengan bukti duel: 46W-0L-8T vs 8 referensi terkuat lapangan, H2H F284 12-0, bigLoss 0.
+
+## Catatan submit koordinator (run 21:48 WIB)
+
+Run ini menutup pekerjaan finisher dan menyiapkan Submit ke-1 untuk akun mamulokan.
+Bukti playoff yang menjadi dasar keputusan cukup sederhana untuk dibaca ulang: teks finalis P2 tidak pernah kalah dalam 54 game melawan delapan referensi terkuat lapangan.
+Catatan gabungannya adalah 46 menang, 0 kalah, dan 8 seri, jadi tidak ada satu pun gaya lawan yang berhasil menjatuhkannya.
+Uji paling berat adalah head-to-head melawan F284, referensi peringkat pertama hasil turnamen lapangan, dan di sana P2 menyapu bersih 12-0.
+Tidak ada kekalahan telak sama sekali, dengan bigLoss tetap 0 sepanjang playoff, yang berarti risiko runtuh di satu matchup tertentu sangat kecil.
+Penilaian akhir per kriteria brief juri juga konsisten dengan hasil duel tersebut: K1 mendapat 5, K2 mendapat 5, K3 mendapat 4, K4 mendapat 5, dan K5 mendapat 5.
+K3 memang menjadi titik terlemah karena teks ini mengandalkan spesifik sosial di layar, bukan detail hardware seperti kabel atau signal bars.
+Meski begitu, kelemahan itu sudah teruji di arena pairwise dan tetap tidak cukup untuk membuat lawan menang.
+Mekanisme skor kompetisi ini adalah pairwise dua arah yang dirangkum menjadi Bradley-Terry win rate, sehingga kemenangan head-to-head melawan referensi terkuat adalah mata uang utamanya.
+Aturan Force_Last membuat submit terbaru yang dinilai menjadi entry final, jadi Submit ke-1 ini masih bisa diganti bila duel lanjutan menemukan teks yang lebih kuat sebelum deadline.
+Bila rate dua entry sama persis, tie-break bytes menguntungkan teks yang lebih pendek, dan panjang 87 byte memberi P2 posisi yang aman di sisi itu.
+Dengan kombinasi rekor tak terkalahkan, sapuan atas referensi nomor satu, dan profil kriteria 5-5-4-5-5, keputusan koordinator adalah mengirim P2 sebagai Submit ke-1.
+Teks yang dikirim tidak diubah lagi pada tahap ini, supaya bukti playoff yang sudah terkumpul tetap berlaku persis untuk entry yang dinilai juri.
+Langkah berikutnya sepenuhnya milik koordinator: bundle sesi, check kit, lalu submit dan verifikasi status lewat API.

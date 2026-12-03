@@ -12,6 +12,8 @@ The competition asks for exactly one line of text: the last words a phone batter
 
 This entry is a petty two-beat farewell: with its final 1%, the battery posts the owner's embarrassing 2019 bangs photo to the family chat — and Grandma makes it her profile picture. It is written as a single plain-text line with no label, caption, or stage direction, and stays well under the 200-character gate so a dying battery could plausibly have said it.
 
+The finalist line is exactly 87 bytes long, which keeps it short enough for a dying battery to plausibly say while also helping in the competition's shorter-text tie-break. Running `node main.ts` writes that single line to `/output/entry.txt` as UTF-8 with no trailing newline, so the file content is the entry itself and nothing else. No build step or dependency is needed beyond Node's built-in TypeScript support.
+
 ## Run
 
 ```sh
